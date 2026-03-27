@@ -1,0 +1,7 @@
+Demo Video Script Guidelines
+
+When recording the verbal presentation or voiceover for the Demo Video, please ensure that you introduce yourself clearly following this format:
+
+"Hello everyone, my name is Mohammed Safwan P, Roll No: 49, and welcome to the demonstration of my Project No: 19: the Real-Time Sentiment Analysis System."
+
+Ensure that "Mohammed Safwan P" is mentioned verbally during the introduction.
